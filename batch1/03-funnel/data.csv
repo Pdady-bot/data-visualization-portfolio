@@ -1,0 +1,541 @@
+Date,Channel,Device,Visits,Product,Cart,Checkout,Purchase
+2025-10-01,Organic,Mobile,47,38,6,3,2
+2025-10-01,Organic,Desktop,46,31,7,6,5
+2025-10-01,Paid search,Mobile,72,60,16,13,9
+2025-10-01,Paid search,Desktop,90,74,18,16,9
+2025-10-01,Referral,Mobile,148,117,37,29,17
+2025-10-01,Referral,Desktop,60,44,19,12,5
+2025-10-02,Organic,Mobile,134,108,29,24,10
+2025-10-02,Organic,Desktop,62,50,5,4,4
+2025-10-02,Paid search,Mobile,58,42,11,10,6
+2025-10-02,Paid search,Desktop,104,87,21,14,12
+2025-10-02,Referral,Mobile,78,63,26,19,8
+2025-10-02,Referral,Desktop,109,78,35,20,17
+2025-10-03,Organic,Mobile,68,47,14,11,5
+2025-10-03,Organic,Desktop,44,37,9,8,6
+2025-10-03,Paid search,Mobile,132,105,26,19,6
+2025-10-03,Paid search,Desktop,56,43,11,9,8
+2025-10-03,Referral,Mobile,101,75,34,25,12
+2025-10-03,Referral,Desktop,55,42,18,11,8
+2025-10-04,Organic,Mobile,76,62,19,11,4
+2025-10-04,Organic,Desktop,146,113,27,21,15
+2025-10-04,Paid search,Mobile,138,114,22,15,8
+2025-10-04,Paid search,Desktop,102,85,22,14,11
+2025-10-04,Referral,Mobile,150,119,42,26,11
+2025-10-04,Referral,Desktop,76,60,22,19,12
+2025-10-05,Organic,Mobile,80,65,16,10,5
+2025-10-05,Organic,Desktop,105,85,22,16,15
+2025-10-05,Paid search,Mobile,94,76,20,13,6
+2025-10-05,Paid search,Desktop,64,52,13,7,4
+2025-10-05,Referral,Mobile,96,67,22,17,11
+2025-10-05,Referral,Desktop,67,49,14,8,6
+2025-10-06,Organic,Mobile,81,66,16,10,2
+2025-10-06,Organic,Desktop,72,55,7,5,5
+2025-10-06,Paid search,Mobile,148,117,31,21,10
+2025-10-06,Paid search,Desktop,145,120,20,11,8
+2025-10-06,Referral,Mobile,60,51,20,15,6
+2025-10-06,Referral,Desktop,66,53,19,16,10
+2025-10-07,Organic,Mobile,118,90,28,18,6
+2025-10-07,Organic,Desktop,67,49,12,9,7
+2025-10-07,Paid search,Mobile,78,65,14,9,4
+2025-10-07,Paid search,Desktop,79,63,15,9,6
+2025-10-07,Referral,Mobile,78,60,16,12,6
+2025-10-07,Referral,Desktop,130,97,34,26,22
+2025-10-08,Organic,Mobile,115,94,32,18,7
+2025-10-08,Organic,Desktop,94,67,12,9,5
+2025-10-08,Paid search,Mobile,47,34,8,6,2
+2025-10-08,Paid search,Desktop,45,36,7,7,6
+2025-10-08,Referral,Mobile,79,60,20,14,8
+2025-10-08,Referral,Desktop,106,88,29,26,17
+2025-10-09,Organic,Mobile,120,92,20,14,10
+2025-10-09,Organic,Desktop,60,43,5,3,3
+2025-10-09,Paid search,Mobile,148,130,21,15,8
+2025-10-09,Paid search,Desktop,80,58,10,9,8
+2025-10-09,Referral,Mobile,72,54,15,12,8
+2025-10-09,Referral,Desktop,83,61,25,22,16
+2025-10-10,Organic,Mobile,48,39,9,6,5
+2025-10-10,Organic,Desktop,98,80,23,20,15
+2025-10-10,Paid search,Mobile,51,39,8,8,2
+2025-10-10,Paid search,Desktop,100,75,21,11,8
+2025-10-10,Referral,Mobile,65,46,15,12,5
+2025-10-10,Referral,Desktop,94,77,25,22,19
+2025-10-11,Organic,Mobile,130,108,23,16,6
+2025-10-11,Organic,Desktop,78,61,15,10,6
+2025-10-11,Paid search,Mobile,48,35,7,6,3
+2025-10-11,Paid search,Desktop,140,110,30,23,18
+2025-10-11,Referral,Mobile,96,77,24,17,8
+2025-10-11,Referral,Desktop,98,82,25,18,13
+2025-10-12,Organic,Mobile,111,83,23,16,9
+2025-10-12,Organic,Desktop,40,33,7,6,6
+2025-10-12,Paid search,Mobile,40,34,9,5,3
+2025-10-12,Paid search,Desktop,70,53,11,9,9
+2025-10-12,Referral,Mobile,136,111,35,27,13
+2025-10-12,Referral,Desktop,148,120,42,35,29
+2025-10-13,Organic,Mobile,47,34,11,8,6
+2025-10-13,Organic,Desktop,73,54,13,7,5
+2025-10-13,Paid search,Mobile,90,73,20,15,10
+2025-10-13,Paid search,Desktop,62,54,11,10,8
+2025-10-13,Referral,Mobile,74,60,16,13,3
+2025-10-13,Referral,Desktop,47,38,17,14,10
+2025-10-14,Organic,Mobile,61,48,10,7,3
+2025-10-14,Organic,Desktop,137,107,25,18,15
+2025-10-14,Paid search,Mobile,103,75,16,12,5
+2025-10-14,Paid search,Desktop,115,97,27,23,16
+2025-10-14,Referral,Mobile,83,61,24,16,8
+2025-10-14,Referral,Desktop,100,82,28,20,15
+2025-10-15,Organic,Mobile,107,84,17,15,10
+2025-10-15,Organic,Desktop,68,52,18,12,12
+2025-10-15,Paid search,Mobile,61,48,16,12,7
+2025-10-15,Paid search,Desktop,46,38,15,10,7
+2025-10-15,Referral,Mobile,136,100,35,31,16
+2025-10-15,Referral,Desktop,84,68,24,18,13
+2025-10-16,Organic,Mobile,111,88,19,13,7
+2025-10-16,Organic,Desktop,147,115,28,23,17
+2025-10-16,Paid search,Mobile,92,79,17,13,5
+2025-10-16,Paid search,Desktop,99,73,15,13,10
+2025-10-16,Referral,Mobile,102,77,29,23,11
+2025-10-16,Referral,Desktop,45,39,13,9,5
+2025-10-17,Organic,Mobile,98,84,14,11,8
+2025-10-17,Organic,Desktop,45,38,8,7,6
+2025-10-17,Paid search,Mobile,59,45,11,8,6
+2025-10-17,Paid search,Desktop,83,69,14,10,6
+2025-10-17,Referral,Mobile,89,69,27,20,12
+2025-10-17,Referral,Desktop,83,61,22,19,12
+2025-10-18,Organic,Mobile,82,68,16,13,6
+2025-10-18,Organic,Desktop,115,88,21,18,11
+2025-10-18,Paid search,Mobile,59,45,9,6,3
+2025-10-18,Paid search,Desktop,64,49,10,9,6
+2025-10-18,Referral,Mobile,125,100,46,35,19
+2025-10-18,Referral,Desktop,61,51,19,14,10
+2025-10-19,Organic,Mobile,130,102,21,17,6
+2025-10-19,Organic,Desktop,78,62,17,12,7
+2025-10-19,Paid search,Mobile,80,63,10,8,6
+2025-10-19,Paid search,Desktop,147,118,23,19,15
+2025-10-19,Referral,Mobile,131,111,36,29,10
+2025-10-19,Referral,Desktop,146,110,29,20,14
+2025-10-20,Organic,Mobile,75,59,16,13,7
+2025-10-20,Organic,Desktop,45,31,6,2,2
+2025-10-20,Paid search,Mobile,122,97,15,13,4
+2025-10-20,Paid search,Desktop,68,51,10,5,3
+2025-10-20,Referral,Mobile,148,106,38,28,15
+2025-10-20,Referral,Desktop,99,79,34,26,19
+2025-10-21,Organic,Mobile,112,89,15,11,6
+2025-10-21,Organic,Desktop,56,41,7,7,3
+2025-10-21,Paid search,Mobile,78,61,13,12,4
+2025-10-21,Paid search,Desktop,42,35,6,5,4
+2025-10-21,Referral,Mobile,74,52,19,14,7
+2025-10-21,Referral,Desktop,44,35,15,6,6
+2025-10-22,Organic,Mobile,76,58,12,11,5
+2025-10-22,Organic,Desktop,41,33,12,5,3
+2025-10-22,Paid search,Mobile,146,114,31,21,9
+2025-10-22,Paid search,Desktop,94,73,16,14,9
+2025-10-22,Referral,Mobile,78,60,15,12,7
+2025-10-22,Referral,Desktop,70,58,21,13,9
+2025-10-23,Organic,Mobile,55,45,8,6,3
+2025-10-23,Organic,Desktop,52,43,11,7,6
+2025-10-23,Paid search,Mobile,111,89,22,17,7
+2025-10-23,Paid search,Desktop,53,40,11,9,7
+2025-10-23,Referral,Mobile,114,83,26,20,8
+2025-10-23,Referral,Desktop,109,83,33,21,15
+2025-10-24,Organic,Mobile,70,54,15,12,5
+2025-10-24,Organic,Desktop,103,78,18,14,9
+2025-10-24,Paid search,Mobile,93,77,19,17,9
+2025-10-24,Paid search,Desktop,67,52,16,13,5
+2025-10-24,Referral,Mobile,146,111,37,25,10
+2025-10-24,Referral,Desktop,46,33,8,6,4
+2025-10-25,Organic,Mobile,136,109,40,30,19
+2025-10-25,Organic,Desktop,132,98,22,15,10
+2025-10-25,Paid search,Mobile,61,43,6,6,3
+2025-10-25,Paid search,Desktop,135,104,18,13,10
+2025-10-25,Referral,Mobile,55,47,17,11,4
+2025-10-25,Referral,Desktop,126,98,41,28,19
+2025-10-26,Organic,Mobile,111,87,11,10,6
+2025-10-26,Organic,Desktop,112,91,20,14,8
+2025-10-26,Paid search,Mobile,127,100,24,19,10
+2025-10-26,Paid search,Desktop,131,103,26,16,14
+2025-10-26,Referral,Mobile,76,60,17,11,9
+2025-10-26,Referral,Desktop,118,92,34,27,18
+2025-10-27,Organic,Mobile,59,48,7,5,4
+2025-10-27,Organic,Desktop,136,114,30,19,16
+2025-10-27,Paid search,Mobile,116,88,18,14,8
+2025-10-27,Paid search,Desktop,73,59,16,14,10
+2025-10-27,Referral,Mobile,90,66,20,18,12
+2025-10-27,Referral,Desktop,89,72,26,18,11
+2025-10-28,Organic,Mobile,84,63,14,12,5
+2025-10-28,Organic,Desktop,62,44,13,11,10
+2025-10-28,Paid search,Mobile,50,42,14,10,7
+2025-10-28,Paid search,Desktop,116,89,26,14,13
+2025-10-28,Referral,Mobile,124,99,40,27,17
+2025-10-28,Referral,Desktop,148,116,33,26,16
+2025-10-29,Organic,Mobile,114,83,12,11,5
+2025-10-29,Organic,Desktop,54,45,10,7,4
+2025-10-29,Paid search,Mobile,94,69,19,14,6
+2025-10-29,Paid search,Desktop,102,74,22,12,9
+2025-10-29,Referral,Mobile,69,50,15,11,6
+2025-10-29,Referral,Desktop,148,114,40,26,22
+2025-10-30,Organic,Mobile,68,49,15,11,6
+2025-10-30,Organic,Desktop,91,69,21,15,12
+2025-10-30,Paid search,Mobile,57,45,9,6,2
+2025-10-30,Paid search,Desktop,118,93,25,19,13
+2025-10-30,Referral,Mobile,129,96,33,22,8
+2025-10-30,Referral,Desktop,61,50,19,14,10
+2025-10-31,Organic,Mobile,89,61,15,11,8
+2025-10-31,Organic,Desktop,107,88,11,9,6
+2025-10-31,Paid search,Mobile,63,52,17,14,5
+2025-10-31,Paid search,Desktop,44,34,9,8,8
+2025-10-31,Referral,Mobile,147,109,43,33,17
+2025-10-31,Referral,Desktop,106,83,27,21,14
+2025-11-01,Organic,Mobile,82,67,13,8,5
+2025-11-01,Organic,Desktop,82,60,20,14,10
+2025-11-01,Paid search,Mobile,128,93,15,11,5
+2025-11-01,Paid search,Desktop,90,67,18,15,12
+2025-11-01,Referral,Mobile,116,84,25,19,9
+2025-11-01,Referral,Desktop,147,111,40,25,16
+2025-11-02,Organic,Mobile,102,77,14,11,6
+2025-11-02,Organic,Desktop,125,104,26,15,10
+2025-11-02,Paid search,Mobile,53,41,13,11,3
+2025-11-02,Paid search,Desktop,140,111,19,15,8
+2025-11-02,Referral,Mobile,150,120,29,22,10
+2025-11-02,Referral,Desktop,74,60,23,13,7
+2025-11-03,Organic,Mobile,131,99,31,19,9
+2025-11-03,Organic,Desktop,114,89,20,16,10
+2025-11-03,Paid search,Mobile,53,38,9,7,6
+2025-11-03,Paid search,Desktop,144,120,28,19,14
+2025-11-03,Referral,Mobile,48,36,14,10,5
+2025-11-03,Referral,Desktop,40,26,10,5,4
+2025-11-04,Organic,Mobile,102,76,25,18,8
+2025-11-04,Organic,Desktop,128,103,31,21,17
+2025-11-04,Paid search,Mobile,60,42,10,5,5
+2025-11-04,Paid search,Desktop,145,108,23,18,11
+2025-11-04,Referral,Mobile,59,52,18,15,10
+2025-11-04,Referral,Desktop,150,126,36,26,19
+2025-11-05,Organic,Mobile,101,78,15,10,5
+2025-11-05,Organic,Desktop,56,43,16,13,10
+2025-11-05,Paid search,Mobile,55,48,7,5,3
+2025-11-05,Paid search,Desktop,105,79,16,14,10
+2025-11-05,Referral,Mobile,74,55,19,13,6
+2025-11-05,Referral,Desktop,117,96,30,21,15
+2025-11-06,Organic,Mobile,115,92,28,20,8
+2025-11-06,Organic,Desktop,81,61,19,14,10
+2025-11-06,Paid search,Mobile,107,87,24,18,6
+2025-11-06,Paid search,Desktop,102,82,17,10,7
+2025-11-06,Referral,Mobile,135,102,40,29,14
+2025-11-06,Referral,Desktop,99,78,29,27,19
+2025-11-07,Organic,Mobile,66,55,11,7,4
+2025-11-07,Organic,Desktop,49,40,8,8,6
+2025-11-07,Paid search,Mobile,40,35,9,7,2
+2025-11-07,Paid search,Desktop,53,42,5,2,1
+2025-11-07,Referral,Mobile,116,85,38,24,13
+2025-11-07,Referral,Desktop,75,57,26,21,15
+2025-11-08,Organic,Mobile,98,74,18,14,6
+2025-11-08,Organic,Desktop,58,49,12,9,4
+2025-11-08,Paid search,Mobile,144,114,29,22,13
+2025-11-08,Paid search,Desktop,109,87,19,17,9
+2025-11-08,Referral,Mobile,149,117,29,19,8
+2025-11-08,Referral,Desktop,134,103,35,24,20
+2025-11-09,Organic,Mobile,126,96,18,16,5
+2025-11-09,Organic,Desktop,61,45,7,6,6
+2025-11-09,Paid search,Mobile,127,101,19,14,6
+2025-11-09,Paid search,Desktop,150,120,30,22,18
+2025-11-09,Referral,Mobile,85,61,24,19,16
+2025-11-09,Referral,Desktop,137,111,35,28,19
+2025-11-10,Organic,Mobile,66,50,14,10,6
+2025-11-10,Organic,Desktop,89,72,15,8,7
+2025-11-10,Paid search,Mobile,137,108,29,20,8
+2025-11-10,Paid search,Desktop,88,72,15,10,7
+2025-11-10,Referral,Mobile,114,93,28,21,12
+2025-11-10,Referral,Desktop,146,121,46,36,27
+2025-11-11,Organic,Mobile,104,77,14,11,8
+2025-11-11,Organic,Desktop,84,57,11,7,7
+2025-11-11,Paid search,Mobile,54,48,8,4,2
+2025-11-11,Paid search,Desktop,63,51,11,8,7
+2025-11-11,Referral,Mobile,105,81,22,16,8
+2025-11-11,Referral,Desktop,108,87,27,21,14
+2025-11-12,Organic,Mobile,51,37,8,6,6
+2025-11-12,Organic,Desktop,72,57,22,14,11
+2025-11-12,Paid search,Mobile,114,88,20,14,11
+2025-11-12,Paid search,Desktop,87,67,22,16,14
+2025-11-12,Referral,Mobile,101,72,23,18,8
+2025-11-12,Referral,Desktop,96,79,26,16,9
+2025-11-13,Organic,Mobile,93,70,20,16,8
+2025-11-13,Organic,Desktop,75,60,12,10,6
+2025-11-13,Paid search,Mobile,58,44,13,10,3
+2025-11-13,Paid search,Desktop,147,118,32,28,23
+2025-11-13,Referral,Mobile,82,62,20,16,6
+2025-11-13,Referral,Desktop,145,122,46,34,28
+2025-11-14,Organic,Mobile,82,62,10,7,5
+2025-11-14,Organic,Desktop,114,79,24,17,16
+2025-11-14,Paid search,Mobile,65,47,13,10,4
+2025-11-14,Paid search,Desktop,84,62,16,10,7
+2025-11-14,Referral,Mobile,84,71,21,14,6
+2025-11-14,Referral,Desktop,51,36,9,7,5
+2025-11-15,Organic,Mobile,103,78,19,16,7
+2025-11-15,Organic,Desktop,60,45,10,7,5
+2025-11-15,Paid search,Mobile,56,42,12,7,6
+2025-11-15,Paid search,Desktop,63,46,13,9,6
+2025-11-15,Referral,Mobile,68,61,24,21,11
+2025-11-15,Referral,Desktop,103,87,27,19,13
+2025-11-16,Organic,Mobile,72,56,18,14,8
+2025-11-16,Organic,Desktop,119,96,22,17,14
+2025-11-16,Paid search,Mobile,127,102,22,15,5
+2025-11-16,Paid search,Desktop,62,49,11,5,3
+2025-11-16,Referral,Mobile,48,38,12,8,5
+2025-11-16,Referral,Desktop,63,53,24,20,14
+2025-11-17,Organic,Mobile,80,60,12,9,4
+2025-11-17,Organic,Desktop,116,91,26,18,13
+2025-11-17,Paid search,Mobile,103,86,17,14,7
+2025-11-17,Paid search,Desktop,72,54,16,14,13
+2025-11-17,Referral,Mobile,49,41,14,9,8
+2025-11-17,Referral,Desktop,115,101,39,32,22
+2025-11-18,Organic,Mobile,144,114,23,16,7
+2025-11-18,Organic,Desktop,136,102,29,17,13
+2025-11-18,Paid search,Mobile,62,51,8,4,1
+2025-11-18,Paid search,Desktop,55,38,8,4,3
+2025-11-18,Referral,Mobile,100,80,27,19,6
+2025-11-18,Referral,Desktop,90,70,23,15,10
+2025-11-19,Organic,Mobile,58,46,14,10,5
+2025-11-19,Organic,Desktop,89,64,18,12,9
+2025-11-19,Paid search,Mobile,131,104,25,13,9
+2025-11-19,Paid search,Desktop,98,67,20,16,9
+2025-11-19,Referral,Mobile,88,62,16,12,10
+2025-11-19,Referral,Desktop,86,67,24,18,14
+2025-11-20,Organic,Mobile,67,53,16,15,8
+2025-11-20,Organic,Desktop,81,65,14,10,7
+2025-11-20,Paid search,Mobile,49,38,14,9,7
+2025-11-20,Paid search,Desktop,117,81,24,18,11
+2025-11-20,Referral,Mobile,59,43,16,13,7
+2025-11-20,Referral,Desktop,50,39,17,15,9
+2025-11-21,Organic,Mobile,42,29,8,8,3
+2025-11-21,Organic,Desktop,84,66,13,8,4
+2025-11-21,Paid search,Mobile,135,106,28,18,8
+2025-11-21,Paid search,Desktop,130,105,25,17,15
+2025-11-21,Referral,Mobile,120,92,34,25,15
+2025-11-21,Referral,Desktop,75,51,20,13,9
+2025-11-22,Organic,Mobile,135,106,35,23,11
+2025-11-22,Organic,Desktop,101,77,31,24,20
+2025-11-22,Paid search,Mobile,108,86,28,22,11
+2025-11-22,Paid search,Desktop,150,116,24,17,15
+2025-11-22,Referral,Mobile,121,87,25,17,9
+2025-11-22,Referral,Desktop,81,68,22,15,12
+2025-11-23,Organic,Mobile,62,54,13,10,5
+2025-11-23,Organic,Desktop,67,54,10,8,8
+2025-11-23,Paid search,Mobile,59,44,11,7,6
+2025-11-23,Paid search,Desktop,92,72,23,16,15
+2025-11-23,Referral,Mobile,113,84,33,26,7
+2025-11-23,Referral,Desktop,114,91,32,22,19
+2025-11-24,Organic,Mobile,105,80,15,12,10
+2025-11-24,Organic,Desktop,48,35,5,5,4
+2025-11-24,Paid search,Mobile,52,35,7,4,2
+2025-11-24,Paid search,Desktop,117,96,24,16,11
+2025-11-24,Referral,Mobile,106,83,28,23,13
+2025-11-24,Referral,Desktop,106,87,31,19,15
+2025-11-25,Organic,Mobile,127,104,22,16,6
+2025-11-25,Organic,Desktop,61,47,11,6,5
+2025-11-25,Paid search,Mobile,67,46,19,16,8
+2025-11-25,Paid search,Desktop,61,48,11,9,8
+2025-11-25,Referral,Mobile,46,37,12,9,3
+2025-11-25,Referral,Desktop,72,54,16,11,7
+2025-11-26,Organic,Mobile,133,111,33,25,9
+2025-11-26,Organic,Desktop,114,88,26,19,12
+2025-11-26,Paid search,Mobile,55,45,13,12,4
+2025-11-26,Paid search,Desktop,119,100,23,16,13
+2025-11-26,Referral,Mobile,90,76,31,19,12
+2025-11-26,Referral,Desktop,92,72,26,23,12
+2025-11-27,Organic,Mobile,42,28,10,6,3
+2025-11-27,Organic,Desktop,76,59,16,14,8
+2025-11-27,Paid search,Mobile,115,86,22,18,6
+2025-11-27,Paid search,Desktop,123,91,24,16,11
+2025-11-27,Referral,Mobile,89,66,29,21,9
+2025-11-27,Referral,Desktop,144,113,38,29,21
+2025-11-28,Organic,Mobile,65,55,12,12,4
+2025-11-28,Organic,Desktop,146,123,24,19,17
+2025-11-28,Paid search,Mobile,55,41,13,11,3
+2025-11-28,Paid search,Desktop,75,63,16,14,11
+2025-11-28,Referral,Mobile,53,35,12,10,3
+2025-11-28,Referral,Desktop,90,69,26,17,11
+2025-11-29,Organic,Mobile,132,111,33,26,10
+2025-11-29,Organic,Desktop,47,37,14,9,6
+2025-11-29,Paid search,Mobile,133,100,24,19,4
+2025-11-29,Paid search,Desktop,57,45,12,9,5
+2025-11-29,Referral,Mobile,125,96,27,21,15
+2025-11-29,Referral,Desktop,80,57,20,14,10
+2025-11-30,Organic,Mobile,145,112,28,22,6
+2025-11-30,Organic,Desktop,51,43,16,11,7
+2025-11-30,Paid search,Mobile,44,33,10,8,4
+2025-11-30,Paid search,Desktop,134,105,25,20,12
+2025-11-30,Referral,Mobile,52,43,18,12,6
+2025-11-30,Referral,Desktop,106,82,23,19,16
+2025-12-01,Organic,Mobile,95,79,14,8,4
+2025-12-01,Organic,Desktop,94,73,17,13,10
+2025-12-01,Paid search,Mobile,73,50,11,10,5
+2025-12-01,Paid search,Desktop,109,90,23,21,14
+2025-12-01,Referral,Mobile,93,72,27,23,12
+2025-12-01,Referral,Desktop,58,44,19,13,12
+2025-12-02,Organic,Mobile,84,72,17,13,10
+2025-12-02,Organic,Desktop,86,72,17,16,14
+2025-12-02,Paid search,Mobile,127,105,18,16,8
+2025-12-02,Paid search,Desktop,85,62,12,8,6
+2025-12-02,Referral,Mobile,118,96,41,32,18
+2025-12-02,Referral,Desktop,61,52,17,13,6
+2025-12-03,Organic,Mobile,125,94,23,20,13
+2025-12-03,Organic,Desktop,128,95,18,12,9
+2025-12-03,Paid search,Mobile,89,67,11,6,2
+2025-12-03,Paid search,Desktop,106,86,22,16,12
+2025-12-03,Referral,Mobile,136,97,30,20,9
+2025-12-03,Referral,Desktop,76,61,23,17,13
+2025-12-04,Organic,Mobile,57,48,15,12,4
+2025-12-04,Organic,Desktop,70,56,15,11,8
+2025-12-04,Paid search,Mobile,43,32,4,4,2
+2025-12-04,Paid search,Desktop,104,81,22,16,10
+2025-12-04,Referral,Mobile,64,49,15,11,7
+2025-12-04,Referral,Desktop,147,102,38,29,21
+2025-12-05,Organic,Mobile,59,45,7,5,3
+2025-12-05,Organic,Desktop,125,96,21,17,13
+2025-12-05,Paid search,Mobile,130,104,26,20,9
+2025-12-05,Paid search,Desktop,144,114,24,19,16
+2025-12-05,Referral,Mobile,134,108,46,31,14
+2025-12-05,Referral,Desktop,111,85,35,25,19
+2025-12-06,Organic,Mobile,148,115,31,24,12
+2025-12-06,Organic,Desktop,148,116,41,26,19
+2025-12-06,Paid search,Mobile,72,53,12,11,6
+2025-12-06,Paid search,Desktop,40,30,6,4,4
+2025-12-06,Referral,Mobile,145,117,37,27,16
+2025-12-06,Referral,Desktop,45,33,10,6,5
+2025-12-07,Organic,Mobile,96,74,21,15,7
+2025-12-07,Organic,Desktop,136,113,31,25,19
+2025-12-07,Paid search,Mobile,132,100,19,16,10
+2025-12-07,Paid search,Desktop,49,43,12,8,8
+2025-12-07,Referral,Mobile,149,117,34,26,15
+2025-12-07,Referral,Desktop,66,54,18,13,10
+2025-12-08,Organic,Mobile,122,90,23,18,7
+2025-12-08,Organic,Desktop,121,94,28,18,10
+2025-12-08,Paid search,Mobile,145,121,32,28,17
+2025-12-08,Paid search,Desktop,89,70,11,8,6
+2025-12-08,Referral,Mobile,150,118,40,26,14
+2025-12-08,Referral,Desktop,85,65,30,21,13
+2025-12-09,Organic,Mobile,131,99,19,15,10
+2025-12-09,Organic,Desktop,100,81,18,9,8
+2025-12-09,Paid search,Mobile,120,84,22,10,5
+2025-12-09,Paid search,Desktop,95,72,21,14,9
+2025-12-09,Referral,Mobile,146,113,39,26,11
+2025-12-09,Referral,Desktop,107,73,22,14,12
+2025-12-10,Organic,Mobile,71,55,20,13,6
+2025-12-10,Organic,Desktop,74,58,14,11,8
+2025-12-10,Paid search,Mobile,133,108,20,16,8
+2025-12-10,Paid search,Desktop,55,39,10,7,5
+2025-12-10,Referral,Mobile,43,32,11,8,4
+2025-12-10,Referral,Desktop,83,69,25,16,12
+2025-12-11,Organic,Mobile,140,101,24,16,5
+2025-12-11,Organic,Desktop,82,65,10,5,3
+2025-12-11,Paid search,Mobile,78,59,13,9,8
+2025-12-11,Paid search,Desktop,109,94,16,11,7
+2025-12-11,Referral,Mobile,121,102,28,20,10
+2025-12-11,Referral,Desktop,75,57,24,18,11
+2025-12-12,Organic,Mobile,80,64,17,13,6
+2025-12-12,Organic,Desktop,96,80,18,11,9
+2025-12-12,Paid search,Mobile,119,86,13,9,5
+2025-12-12,Paid search,Desktop,83,69,15,13,12
+2025-12-12,Referral,Mobile,75,59,24,18,11
+2025-12-12,Referral,Desktop,80,64,20,16,11
+2025-12-13,Organic,Mobile,97,71,20,16,7
+2025-12-13,Organic,Desktop,40,29,3,3,3
+2025-12-13,Paid search,Mobile,77,66,9,4,2
+2025-12-13,Paid search,Desktop,52,37,9,7,4
+2025-12-13,Referral,Mobile,69,53,20,19,11
+2025-12-13,Referral,Desktop,138,103,30,22,17
+2025-12-14,Organic,Mobile,62,40,6,5,2
+2025-12-14,Organic,Desktop,89,68,17,13,9
+2025-12-14,Paid search,Mobile,114,90,18,15,6
+2025-12-14,Paid search,Desktop,120,91,26,20,14
+2025-12-14,Referral,Mobile,94,79,26,16,10
+2025-12-14,Referral,Desktop,42,34,10,9,7
+2025-12-15,Organic,Mobile,49,35,6,4,3
+2025-12-15,Organic,Desktop,86,64,15,12,10
+2025-12-15,Paid search,Mobile,119,92,15,12,4
+2025-12-15,Paid search,Desktop,141,109,35,24,18
+2025-12-15,Referral,Mobile,94,71,18,14,5
+2025-12-15,Referral,Desktop,76,62,29,17,12
+2025-12-16,Organic,Mobile,112,88,22,15,4
+2025-12-16,Organic,Desktop,95,75,19,13,10
+2025-12-16,Paid search,Mobile,130,103,28,18,9
+2025-12-16,Paid search,Desktop,73,57,13,12,12
+2025-12-16,Referral,Mobile,103,87,28,20,12
+2025-12-16,Referral,Desktop,70,54,23,19,11
+2025-12-17,Organic,Mobile,92,79,19,12,7
+2025-12-17,Organic,Desktop,133,107,25,17,14
+2025-12-17,Paid search,Mobile,146,122,30,20,7
+2025-12-17,Paid search,Desktop,97,79,15,10,7
+2025-12-17,Referral,Mobile,90,69,24,18,8
+2025-12-17,Referral,Desktop,106,82,26,19,16
+2025-12-18,Organic,Mobile,91,70,19,16,9
+2025-12-18,Organic,Desktop,68,48,13,10,6
+2025-12-18,Paid search,Mobile,82,68,19,17,6
+2025-12-18,Paid search,Desktop,140,101,27,21,17
+2025-12-18,Referral,Mobile,56,47,13,9,3
+2025-12-18,Referral,Desktop,53,40,12,10,8
+2025-12-19,Organic,Mobile,52,36,9,4,3
+2025-12-19,Organic,Desktop,53,44,13,9,7
+2025-12-19,Paid search,Mobile,115,92,19,14,8
+2025-12-19,Paid search,Desktop,112,81,16,12,10
+2025-12-19,Referral,Mobile,120,92,34,25,14
+2025-12-19,Referral,Desktop,141,107,41,30,21
+2025-12-20,Organic,Mobile,99,74,18,12,6
+2025-12-20,Organic,Desktop,123,99,23,16,14
+2025-12-20,Paid search,Mobile,86,68,12,8,5
+2025-12-20,Paid search,Desktop,104,80,22,15,13
+2025-12-20,Referral,Mobile,116,98,30,21,13
+2025-12-20,Referral,Desktop,71,50,20,16,15
+2025-12-21,Organic,Mobile,40,29,7,6,3
+2025-12-21,Organic,Desktop,92,75,25,19,17
+2025-12-21,Paid search,Mobile,139,108,28,18,10
+2025-12-21,Paid search,Desktop,93,67,14,12,8
+2025-12-21,Referral,Mobile,84,64,15,10,3
+2025-12-21,Referral,Desktop,43,36,11,10,8
+2025-12-22,Organic,Mobile,90,75,21,15,9
+2025-12-22,Organic,Desktop,79,60,19,16,10
+2025-12-22,Paid search,Mobile,60,45,8,5,3
+2025-12-22,Paid search,Desktop,52,35,5,3,2
+2025-12-22,Referral,Mobile,134,107,35,24,13
+2025-12-22,Referral,Desktop,122,96,38,32,26
+2025-12-23,Organic,Mobile,42,33,5,5,3
+2025-12-23,Organic,Desktop,136,104,28,20,17
+2025-12-23,Paid search,Mobile,147,110,23,12,8
+2025-12-23,Paid search,Desktop,69,53,12,9,8
+2025-12-23,Referral,Mobile,98,71,26,21,14
+2025-12-23,Referral,Desktop,99,76,26,16,10
+2025-12-24,Organic,Mobile,44,34,8,5,3
+2025-12-24,Organic,Desktop,90,66,17,14,9
+2025-12-24,Paid search,Mobile,44,36,4,2,0
+2025-12-24,Paid search,Desktop,90,68,18,13,10
+2025-12-24,Referral,Mobile,53,38,7,7,4
+2025-12-24,Referral,Desktop,67,46,11,7,5
+2025-12-25,Organic,Mobile,51,39,11,6,3
+2025-12-25,Organic,Desktop,121,94,33,23,16
+2025-12-25,Paid search,Mobile,104,79,15,13,9
+2025-12-25,Paid search,Desktop,57,49,15,11,7
+2025-12-25,Referral,Mobile,47,34,9,6,2
+2025-12-25,Referral,Desktop,74,51,16,13,13
+2025-12-26,Organic,Mobile,124,98,23,21,7
+2025-12-26,Organic,Desktop,147,114,29,19,16
+2025-12-26,Paid search,Mobile,146,118,18,11,3
+2025-12-26,Paid search,Desktop,150,108,25,21,19
+2025-12-26,Referral,Mobile,98,85,31,25,10
+2025-12-26,Referral,Desktop,47,39,9,5,5
+2025-12-27,Organic,Mobile,142,113,28,16,5
+2025-12-27,Organic,Desktop,114,84,27,22,19
+2025-12-27,Paid search,Mobile,63,43,8,7,2
+2025-12-27,Paid search,Desktop,47,34,9,7,6
+2025-12-27,Referral,Mobile,69,59,23,18,7
+2025-12-27,Referral,Desktop,137,105,41,31,25
+2025-12-28,Organic,Mobile,133,107,27,18,10
+2025-12-28,Organic,Desktop,120,93,28,20,15
+2025-12-28,Paid search,Mobile,121,92,17,15,8
+2025-12-28,Paid search,Desktop,114,83,17,12,8
+2025-12-28,Referral,Mobile,94,67,21,14,9
+2025-12-28,Referral,Desktop,140,116,28,24,17
+2025-12-29,Organic,Mobile,104,87,24,16,5
+2025-12-29,Organic,Desktop,87,69,23,14,9
+2025-12-29,Paid search,Mobile,83,68,15,10,3
+2025-12-29,Paid search,Desktop,42,35,6,4,4
+2025-12-29,Referral,Mobile,48,39,13,10,8
+2025-12-29,Referral,Desktop,79,60,21,14,11

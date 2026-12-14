@@ -1,0 +1,30 @@
+{
+  "name": "After Hours",
+  "dataColors": [
+    "#C6FA62",
+    "#F7A2C9",
+    "#AC99FE",
+    "#68E1CC"
+  ],
+  "background": "#28243D",
+  "foreground": "#FAF7EE",
+  "tableAccent": "#C6FA62",
+  "textClasses": {
+    "label": {
+      "color": "#FAF7EE",
+      "fontFace": "Segoe UI"
+    },
+    "callout": {
+      "color": "#FAF7EE",
+      "fontFace": "Segoe UI"
+    },
+    "title": {
+      "color": "#FAF7EE",
+      "fontFace": "Segoe UI"
+    },
+    "header": {
+      "color": "#FAF7EE",
+      "fontFace": "Segoe UI"
+    }
+  }
+}

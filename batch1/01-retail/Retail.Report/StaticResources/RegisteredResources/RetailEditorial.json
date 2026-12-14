@@ -1,0 +1,30 @@
+{
+  "name": "Retail editorial",
+  "dataColors": [
+    "#187D68",
+    "#53778D",
+    "#AB8551",
+    "#77A997"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#183F38",
+  "tableAccent": "#187D68",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#183F38"
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#183F38"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#183F38"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#183F38"
+    }
+  }
+}
