@@ -1,0 +1,196 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "panel0004",
+  "position": {
+    "x": 769.13977254377266,
+    "y": 258.89962859581539,
+    "z": 5,
+    "height": 510.24014394795734,
+    "width": 480.00369097326353,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Signals"
+                    }
+                  },
+                  "Property": "Corridor"
+                }
+              },
+              "queryRef": "Signals.Corridor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Signals"
+                    }
+                  },
+                  "Property": "Coastal country"
+                }
+              },
+              "queryRef": "Signals.Coastal country"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Signals"
+                    }
+                  },
+                  "Property": "Coastal stability"
+                }
+              },
+              "queryRef": "Signals.Coastal stability"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Signals"
+                    }
+                  },
+                  "Property": "Weekly vessel transits"
+                }
+              },
+              "queryRef": "Signals.Weekly vessel transits"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Signals"
+                    }
+                  },
+                  "Property": "Event count"
+                }
+              },
+              "queryRef": "Signals.Event count"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#ACE8D7'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "cb81390a6c39ae6733eb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Signals"
+              }
+            },
+            "Property": "Corridor"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "55c501f94e6f1bf29694",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Signals"
+              }
+            },
+            "Property": "Coastal country"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5c988337ed93b617c1ad",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Signals"
+              }
+            },
+            "Property": "Coastal stability"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1bcd48c3d931ab2ec30e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Signals"
+              }
+            },
+            "Property": "Weekly vessel transits"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a24d8b901ab3e0e1d638",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Signals"
+              }
+            },
+            "Property": "Event count"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

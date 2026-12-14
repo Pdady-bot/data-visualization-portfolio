@@ -1,0 +1,250 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "panel0403",
+  "position": {
+    "x": 20,
+    "y": 230,
+    "z": 4,
+    "height": 535,
+    "width": 1230,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trade"
+                    }
+                  },
+                  "Property": "Mineral"
+                }
+              },
+              "queryRef": "Trade.Mineral"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trade"
+                    }
+                  },
+                  "Property": "Exporter"
+                }
+              },
+              "queryRef": "Trade.Exporter"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trade"
+                    }
+                  },
+                  "Property": "Industry"
+                }
+              },
+              "queryRef": "Trade.Industry"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trade"
+                    }
+                  },
+                  "Property": "Corridor"
+                }
+              },
+              "queryRef": "Trade.Corridor"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trade"
+                    }
+                  },
+                  "Property": "Customs value"
+                }
+              },
+              "queryRef": "Trade.Customs value"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trade"
+                    }
+                  },
+                  "Property": "Supplier share"
+                }
+              },
+              "queryRef": "Trade.Supplier share"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trade"
+                    }
+                  },
+                  "Property": "Stability score"
+                }
+              },
+              "queryRef": "Trade.Stability score"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#7C44F5'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ba85a82ae97f4c74d918",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Trade"
+              }
+            },
+            "Property": "Mineral"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "da66f09d8d36b9193bc9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Trade"
+              }
+            },
+            "Property": "Exporter"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "2cd5af7b07bf9c5d7b8e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Trade"
+              }
+            },
+            "Property": "Industry"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4c78d813cf9c1e96f3e6",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Trade"
+              }
+            },
+            "Property": "Corridor"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "bb7936057c46c6afdd7d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Trade"
+              }
+            },
+            "Property": "Customs value"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4bdfbdd8402733b7559f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Trade"
+              }
+            },
+            "Property": "Supplier share"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3065a013a571a3a00858",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Trade"
+              }
+            },
+            "Property": "Stability score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

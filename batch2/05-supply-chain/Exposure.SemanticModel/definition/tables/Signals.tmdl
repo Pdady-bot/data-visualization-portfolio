@@ -1,0 +1,101 @@
+table Signals
+	lineageTag: 6342435c-0609-452a-afb1-74e77dceb8fe
+
+	measure 'Coastal stability' = AVERAGE(Signals[Governance])
+		formatString: 0.0
+		lineageTag: 20db5b87-6c55-44a7-a44c-d1ab665b159f
+
+	measure 'Event count' = SUM(Signals[Events])
+		formatString: #,0
+		lineageTag: 0c360b12-650b-4231-b848-54d32c53ba23
+
+	measure 'Weekly vessel transits' = DIVIDE(SUM(Signals[Volume]),DISTINCTCOUNT(Signals[Week]))
+		formatString: #,0
+		lineageTag: e2efd5ad-ebf9-4d9f-9f37-43a0db81dcf8
+
+	measure 'Freight index' = AVERAGE(Signals[Freight])
+		formatString: 0.0
+		lineageTag: 48523d0b-0890-4a15-9dd0-7f933654b155
+
+	measure 'Tone index' = AVERAGE(Signals[Tone])
+		formatString: 0.0
+		lineageTag: 0488e0b8-7024-4101-b3e7-93b56b47ca9b
+
+	measure 'Four-week freight' = VAR w=MAX(Signals[Week]) RETURN CALCULATE([Freight index],FILTER(ALL(Signals[Week],Signals[WeekStart]),Signals[Week]<=w && Signals[Week]>w-4))
+		formatString: 0.0
+		lineageTag: d6a5096e-01dc-422d-ae8c-620d713708f9
+
+	measure 'Reaction lag weeks' = VAR a=MINX(FILTER(Signals,Signals[Events]>=4),Signals[Week]) VAR b=MINX(FILTER(Signals,Signals[Week]>=a && Signals[Freight]>=120),Signals[Week]) RETURN IF(HASONEVALUE(Signals[Corridor]) && NOT ISBLANK(a) && NOT ISBLANK(b),b-a)
+		formatString: #,0
+		lineageTag: afc875a2-a360-4639-86a0-f57ae94cb421
+
+	column Corridor
+		dataType: string
+		lineageTag: 3df6f049-1f29-45a2-861a-9a89b1d05ec2
+		summarizeBy: none
+		sourceColumn: Corridor
+
+	column Week
+		dataType: int64
+		lineageTag: 501b6f07-d306-4676-94a9-947da32f4bc6
+		summarizeBy: none
+		sourceColumn: Week
+
+	column WeekStart
+		dataType: string
+		lineageTag: 320ea3d9-b3af-4ec0-be11-39ad22f78c6c
+		summarizeBy: none
+		sourceColumn: WeekStart
+
+	column Events
+		dataType: int64
+		lineageTag: ff22a91f-f38e-47c0-88c4-1bb2660ed01d
+		summarizeBy: none
+		sourceColumn: Events
+
+	column Tone
+		dataType: int64
+		lineageTag: a48ddbb1-3181-417e-ba64-752091d6df47
+		summarizeBy: none
+		sourceColumn: Tone
+
+	column Freight
+		dataType: int64
+		lineageTag: 4c2b21e7-eaf2-49a8-b63e-f5cb06d6c727
+		summarizeBy: none
+		sourceColumn: Freight
+
+	column Volume
+		dataType: int64
+		lineageTag: 17257071-fb2a-4398-a7a1-7c4e978fd5d5
+		summarizeBy: none
+		sourceColumn: Volume
+
+	column Latitude
+		dataType: double
+		lineageTag: 8da2284c-c4b2-46a1-bf3b-f376cbb5d840
+		summarizeBy: none
+		sourceColumn: Latitude
+
+	column Longitude
+		dataType: double
+		lineageTag: f504d403-f345-492b-b948-8f16759f6edb
+		summarizeBy: none
+		sourceColumn: Longitude
+
+	column 'Coastal country'
+		dataType: string
+		lineageTag: 8e208167-dd7e-4acf-ba90-7695493a9e25
+		summarizeBy: none
+		sourceColumn: Coastal country
+
+	column Governance
+		dataType: double
+		lineageTag: fe94c9d7-9aaf-420c-99d3-744db20f5905
+		summarizeBy: none
+		sourceColumn: Governance
+
+	partition Snapshot = m
+		mode: import
+		source = Table.TransformColumnTypes(Table.FromRecords(Json.Document(Binary.Decompress(Binary.FromText("xZpbb9NAEIX/SuTn2Nr72nmk4vJABaIIhBAP29SUiMRGrlOpIP47G4qanbCrWtqpR6rUxrWS8+2c3ZnT+vOv4qwfhs1VPxSr4pm7XLTb8tx1V+1lsSw+tu33YsXvf7gY3TD6mwQTqmTcf/k7nt+23Xjz9573fdcWq1IvixdDu7n+5u/lzF//0G/3O/8byc2yeO3Gzbi/8i+5qA6v++763wUlK7n0atzN6LaLdb/vxuHOf96ndtd2y8W79kflP/Blf9sOnevWh7doKv17OYFAJAjqgIA9EChAIAICZqkIZJyA62gNJCBgRwJhGBWBihMIERDoYw1UykZCkhVBJxCaAMEcEWTKR0LUVAgmhiBKFvpIHRFEiCBChEOBaBBsHIEnjMQBggwRyKpQJxASRmIAQQUIWlIhNHEEYR5vCtBHZE2BsxiCLJl6vCsAHx14iBCirVmWPN6a0weS5GQI0d7sEeK9WSQ7G910waPNWZYi3px5urORHUg82p0VnPEeqsCSPmJ0BNHmrOCM91AEnrSRJOtrPNqbFZzxjjvBJG0kmqdHuBgHtxkX/dfFq37Y7X9ihwXNwIkkzAmENnGINzvXnai3umJyqnykpKBqRiIfKSZoqUnkT8kIqV4QmgeORbPJx8oHSlsS/VnhQAfrz2n0ZyUDE+gXNP7JigU28E9jSPRPyQSBf+qkf1hDoj8rEYT+MTTrjxUHrKZpvlhZwEqa7osVBAzV+uOkAKuI5ONEAKuJ3IM0/xsx0/B27rZuvXbYoz/XsH3JigH9/ubDlf8BDnrubjbuFIJVXE2GQAoAXCtBB4EUA7iB//CYFwIpDHg7EVZiSiRIdQRoJ8JK5OQC6CdOSJGTDoChVE1IkZMRoKNgyJmXIisp1KAWDR3FpLwQWMoCjCbEsIoQIyM2yHB7a0u4MXLCA7CUloTjR06EAI7SpBsDJ0jwkz/kzQyBEyf8/KEJIZBChfcTf2qKt65zO7c489+26KECPq/QVBzIL21T2Zj8e02n4nnV2CniscKEpBCPFSLg8zoziccKD/BJnZnEo4UGRiB+SlhIHP2haxSFdryI0BCoR4sG8JmcmdTnRAIJ1l4SqM+KAhIsPsVxOSkCBN4Bc4KUIFZSyM+Y/YF3NIXzc2Z+YB1NcepgzfqWZNsizfiGRDzWbI+v/ssf", BinaryEncoding.Base64), Compression.Deflate))), {{"Corridor", type text}, {"Week", Int64.Type}, {"WeekStart", type text}, {"Events", Int64.Type}, {"Tone", Int64.Type}, {"Freight", Int64.Type}, {"Volume", Int64.Type}, {"Latitude", type number}, {"Longitude", type number}, {"Coastal country", type text}, {"Governance", type number}})
+

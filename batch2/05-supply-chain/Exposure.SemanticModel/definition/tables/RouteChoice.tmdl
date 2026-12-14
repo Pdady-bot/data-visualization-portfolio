@@ -1,0 +1,13 @@
+table RouteChoice
+	lineageTag: 9acbfbbe-d2f6-4b71-85c9-46a1627bea93
+
+	column 'Target corridor'
+		dataType: string
+		lineageTag: 09473696-c4a4-4637-8870-869c46f75222
+		summarizeBy: none
+		sourceColumn: Target corridor
+
+	partition Snapshot = m
+		mode: import
+		source = Table.TransformColumnTypes(Table.FromRecords(Json.Document(Binary.Decompress(Binary.FromText("i65WCkksSk8tUUjOLyrKTMkvUrJS8svPS1Wq1cEm5ZSYpJCao+ubmJeSmoRDTXBJUWJmiUJ+moJHflFuaRVBZb6JOYnJyYk41AUk5iXmJio4A6kcpdpYAA==", BinaryEncoding.Base64), Compression.Deflate))), {{"Target corridor", type text}})
+

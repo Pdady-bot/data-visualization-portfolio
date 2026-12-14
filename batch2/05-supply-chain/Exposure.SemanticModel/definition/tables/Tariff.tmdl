@@ -1,0 +1,13 @@
+table Tariff
+	lineageTag: de0fdb3a-8324-4ee6-9da2-db320e679e0c
+
+	column 'Tariff percent'
+		dataType: int64
+		lineageTag: 745a39fc-63bf-41f4-9b7e-2046407f5ba9
+		summarizeBy: none
+		sourceColumn: Tariff percent
+
+	partition Snapshot = m
+		mode: import
+		source = Table.TransformColumnTypes(Table.FromRecords(Json.Document(Binary.Decompress(Binary.FromText("i65WCkksykxLUyhILUpOzStRsjKo1cEUNMUmaIhVqSFWtUZY1RphVWtqUBsLAA==", BinaryEncoding.Base64), Compression.Deflate))), {{"Tariff percent", Int64.Type}})
+

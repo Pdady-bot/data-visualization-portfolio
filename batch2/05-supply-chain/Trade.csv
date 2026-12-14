@@ -1,0 +1,49 @@
+Mineral,Exporter,Industry,Corridor,CustomsUSD,FreightUSD,Stability
+Lithium,Australia,EV,Bab el-Mandeb,54880,2195,81.32
+Lithium,Australia,Aerospace,Strait of Hormuz,40880,2044,81.32
+Lithium,Australia,Defense,Strait of Malacca,28560,1714,81.32
+Lithium,Chile,EV,Strait of Hormuz,23520,941,67.62
+Lithium,Chile,Aerospace,Strait of Malacca,17520,876,67.62
+Lithium,Chile,Defense,Panama Canal,12240,734,67.62
+Lithium,Argentina,EV,Strait of Malacca,13720,549,65.19
+Lithium,Argentina,Aerospace,Panama Canal,10220,511,65.19
+Lithium,Argentina,Defense,Bab el-Mandeb,7140,428,65.19
+Lithium,China,EV,Panama Canal,5880,235,62.3
+Lithium,China,Aerospace,Bab el-Mandeb,4380,219,62.3
+Lithium,China,Defense,Strait of Hormuz,3060,184,62.3
+Cobalt,DR Congo,EV,Strait of Hormuz,135240,5410,31.0
+Cobalt,DR Congo,Aerospace,Strait of Malacca,100740,5037,31.0
+Cobalt,DR Congo,Defense,Panama Canal,70380,4223,31.0
+Cobalt,Indonesia,EV,Strait of Malacca,31360,1254,55.4
+Cobalt,Indonesia,Aerospace,Panama Canal,23360,1168,55.4
+Cobalt,Indonesia,Defense,Bab el-Mandeb,16320,979,55.4
+Cobalt,Canada,EV,Panama Canal,19600,784,76.78
+Cobalt,Canada,Aerospace,Bab el-Mandeb,14600,730,76.78
+Cobalt,Canada,Defense,Strait of Hormuz,10200,612,76.78
+Cobalt,Australia,EV,Bab el-Mandeb,9800,392,81.32
+Cobalt,Australia,Aerospace,Strait of Hormuz,7300,365,81.32
+Cobalt,Australia,Defense,Strait of Malacca,5100,306,81.32
+Rare earths,China,EV,Strait of Malacca,217560,8702,62.3
+Rare earths,China,Aerospace,Panama Canal,162060,8103,62.3
+Rare earths,China,Defense,Bab el-Mandeb,113220,6793,62.3
+Rare earths,Australia,EV,Panama Canal,35280,1411,81.32
+Rare earths,Australia,Aerospace,Bab el-Mandeb,26280,1314,81.32
+Rare earths,Australia,Defense,Strait of Hormuz,18360,1102,81.32
+Rare earths,Malaysia,EV,Bab el-Mandeb,23520,941,70.14
+Rare earths,Malaysia,Aerospace,Strait of Hormuz,17520,876,70.14
+Rare earths,Malaysia,Defense,Strait of Malacca,12240,734,70.14
+Rare earths,United States,EV,Strait of Hormuz,17640,706,63.06
+Rare earths,United States,Aerospace,Strait of Malacca,13140,657,63.06
+Rare earths,United States,Defense,Panama Canal,9180,551,63.06
+Semiconductor-grade silicon,Germany,EV,Panama Canal,168560,6742,74.97
+Semiconductor-grade silicon,Germany,Aerospace,Bab el-Mandeb,125560,6278,74.97
+Semiconductor-grade silicon,Germany,Defense,Strait of Hormuz,87720,5263,74.97
+Semiconductor-grade silicon,Japan,EV,Bab el-Mandeb,121520,4861,88.1
+Semiconductor-grade silicon,Japan,Aerospace,Strait of Hormuz,90520,4526,88.1
+Semiconductor-grade silicon,Japan,Defense,Strait of Malacca,63240,3794,88.1
+Semiconductor-grade silicon,United States,EV,Strait of Hormuz,74480,2979,63.06
+Semiconductor-grade silicon,United States,Aerospace,Strait of Malacca,55480,2774,63.06
+Semiconductor-grade silicon,United States,Defense,Panama Canal,38760,2326,63.06
+Semiconductor-grade silicon,China,EV,Strait of Malacca,27440,1098,62.3
+Semiconductor-grade silicon,China,Aerospace,Panama Canal,20440,1022,62.3
+Semiconductor-grade silicon,China,Defense,Bab el-Mandeb,14280,857,62.3

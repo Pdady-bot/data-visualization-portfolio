@@ -1,0 +1,13 @@
+table ExporterChoice
+	lineageTag: 70bc9822-05fa-4d8a-8abf-3ebfb575fbfd
+
+	column 'Target exporter'
+		dataType: string
+		lineageTag: 2f1c3edd-918e-4ba2-99ea-e6fbb7ab38f0
+		summarizeBy: none
+		sourceColumn: Target exporter
+
+	partition Snapshot = m
+		mode: import
+		source = Table.TransformColumnTypes(Table.FromRecords(Json.Document(Binary.Decompress(Binary.FromText("dc9LCgIxEATQq4ReewJ3MoIo6MLPSlwUpBkDsTMkLTjI3N0cwNr2o6jq+1euqKN60M9UqmuVtZyKqSyrf7TpB/NkYP5uXpET8wGGSPGZMivuRku35zAUGwvhndYXbCa6t9jfbXTxAROM2BEZM4/eLLnGcHG4NlkePw==", BinaryEncoding.Base64), Compression.Deflate))), {{"Target exporter", type text}})
+

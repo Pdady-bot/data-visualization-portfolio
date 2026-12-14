@@ -1,0 +1,18 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-NG
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Trade","Signals","RouteChoice","ExporterChoice","Tariff"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Trade
+ref table Signals
+ref table RouteChoice
+ref table ExporterChoice
+ref table Tariff
+

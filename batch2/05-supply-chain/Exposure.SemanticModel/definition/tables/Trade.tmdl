@@ -1,0 +1,89 @@
+table Trade
+	lineageTag: 0f098523-b950-4ece-8fee-7ff115779386
+
+	measure 'Customs value' = SUM(Trade[CustomsUSD])
+		formatString: $#,0
+		lineageTag: e4ad1bcf-5171-4dc3-8851-94dc71eb2b86
+
+	measure 'Base landed cost' = [Customs value]+SUM(Trade[FreightUSD])
+		formatString: $#,0
+		lineageTag: bf185ba2-3a18-45f5-ac09-582802fedc6d
+
+	measure 'Supplier share' = DIVIDE([Customs value],CALCULATE([Customs value],REMOVEFILTERS(Trade[Exporter])))
+		formatString: 0.0%
+		lineageTag: ea4a81c7-2781-44ac-989a-2b7e76de8c51
+
+	measure HHI = SUMX(CALCULATETABLE(VALUES(Trade[Exporter]),REMOVEFILTERS(Trade[Exporter])),VAR s=[Supplier share] RETURN 10000*s*s)
+		formatString: #,0
+		lineageTag: 6ba4c147-60ea-4bfb-9b95-7b897e54bf93
+
+	measure 'Stability score' = DIVIDE(SUMX(Trade,Trade[CustomsUSD]*Trade[Stability]),[Customs value])
+		formatString: 0.0
+		lineageTag: 6cdddfbf-1a72-4a0a-b800-7bf4903e0610
+
+	measure 'Exposure score' = 0.5*[HHI]/100+0.5*(100-[Stability score])
+		formatString: 0.0
+		lineageTag: 6f0ba828-88da-4fe8-a15c-0702550be37e
+
+	measure 'Added cost' = VAR r=SELECTEDVALUE(RouteChoice[Target corridor]) VAR e=SELECTEDVALUE(ExporterChoice[Target exporter]) VAR t=SELECTEDVALUE(Tariff[Tariff percent],0)/100 RETURN SUMX(Trade,IF(Trade[Corridor]=r,Trade[CustomsUSD]*t,0)+IF(Trade[Exporter]=e,Trade[CustomsUSD]*0.18,0))
+		formatString: $#,0
+		lineageTag: b74c5768-328f-47a0-9e7d-da0d15e16657
+
+	measure 'Scenario landed cost' = [Base landed cost]+[Added cost]
+		formatString: $#,0
+		lineageTag: 8f63e668-e8ca-46e8-b1c4-e3edee2889e8
+
+	measure 'Cost uplift' = DIVIDE([Added cost],[Base landed cost])
+		formatString: 0.0%
+		lineageTag: 77e7ee46-4d15-4a1f-aa4b-5e9e0bdf9a02
+
+	measure 'Added days' = VAR r=SELECTEDVALUE(RouteChoice[Target corridor]) VAR e=SELECTEDVALUE(ExporterChoice[Target exporter]) RETURN DIVIDE(SUMX(Trade,Trade[CustomsUSD]*(IF(Trade[Corridor]=r && SELECTEDVALUE(Tariff[Tariff percent],0)>0,2,0)+IF(Trade[Exporter]=e,10,0))),[Customs value])
+		formatString: 0.0
+		lineageTag: 7ae362ef-41b8-4434-a6f0-238b15eba459
+
+	column Mineral
+		dataType: string
+		lineageTag: 4105c333-2dac-44d0-904a-8e63a5e35afb
+		summarizeBy: none
+		sourceColumn: Mineral
+
+	column Exporter
+		dataType: string
+		lineageTag: f3e36d51-96b0-4e59-97ed-b820d8c28e86
+		summarizeBy: none
+		sourceColumn: Exporter
+
+	column Industry
+		dataType: string
+		lineageTag: 83d85faf-369a-41d5-9575-e3927d5c426a
+		summarizeBy: none
+		sourceColumn: Industry
+
+	column Corridor
+		dataType: string
+		lineageTag: ea333192-34c7-4cc6-9de4-e1cd2c2c7abb
+		summarizeBy: none
+		sourceColumn: Corridor
+
+	column CustomsUSD
+		dataType: int64
+		lineageTag: cb0aa6b6-4e0d-4956-bb73-04275290456b
+		summarizeBy: none
+		sourceColumn: CustomsUSD
+
+	column FreightUSD
+		dataType: int64
+		lineageTag: bbb11aa8-2071-4c7b-af41-208f3234f596
+		summarizeBy: none
+		sourceColumn: FreightUSD
+
+	column Stability
+		dataType: double
+		lineageTag: 0677e454-9543-4cdc-b91b-2b8f48b1b6de
+		summarizeBy: none
+		sourceColumn: Stability
+
+	partition Snapshot = m
+		mode: import
+		source = Table.TransformColumnTypes(Table.FromRecords(Json.Document(Binary.Decompress(Binary.FromText("vdhdT9swFAbgvxLlukT+tsMdK+xLQ5qo2M20C7c1baQ2QUmQxqb997m7i53G9YnZFSIN8HDsvD4n33/n91VtWn3Ir/MvVb+vXo75Ir/7+dy0vWntxZuXrrcfV9pe/lRvT9+92st33+z3y6Ztq21zuu2dXmfmcHWv661Znz6yNzbH7nF1m19zphRa5O9bU+32/b9LBJd8ka96va4OVW9/ocIFJX8WUM6NaZvuWW/MULWy91Z91jxlH5v2+PLLgTHkwxBjKWG35snU3VnWvT7ozUY7LqK4cFxYYphrua8OZnrtAlUilBNHUzI8wAhZCCAmuHLjJcLSQykpUqFGV+2rrvVRZ0v75eBqCGGORlIG0ty0O1P3VR143oL1odKtD2flUMQLXMJFZxZuqkqIeCaMU5pG120qmuxT5YgYUSCR3UWhNZsoDfeDiA4DUpCCwhhnFmqqLIyOBHYiTiARRyOIIi8PFQt4ls1aH/oh5/YhWzb1rpmVh9jmobtrOMNo4KG4QFAPNBIRkp4LUZnMFZuKEnnbiBFCAR6LaGrThZqQUIUopt4+Iny4kTgvGBgUn4mE+iQsVDpSdCRiQb3jXpYA0Onf3cIjEZcCuWeq89BLUUgFgwBCETMfRFEqECQW7YHqigQmEFGCLr9UroWWJNSyRlhgLb5dIVclgpNHhArU33PsoZAIoR50azKj237fRXcewYHDttNuDCmJSOCIjSEB2kVBvGNfYUQTouLDEVOvhxWyBJsufO4mqmSbEfeQxczpqmN2U9zTN1UrInwZDU+xsTJQcKqRUxcF0+os7fRUvQbbk8lihYdsiQrMZoFgEXrBqD2fBsrRC8buGNljXfVmm9mf7k03b0SQwoM5CS9ogcR8GHRWoN7gK7h8C2Ds0FBiNzQ4xyHYyhyrTWP/6KZv2qtdq7cm6+zt9toQ+sG0R12/wptS4b+aE5I5PRcrSpkSCGlWCfehRKq3hUKyWEn/TRURNBn0s37WNTyYMcFe/DElnANWFTgdDxbTJfKdtpBv6ARltp0u3eShsmSpmOkyXDLmvQRzB+E5UZQ+1Dn3xVKy/yGOTXlqOwjvhScJnpAXU1PMRHYDuD0iKlWg058jBLw9QiNGEhrb5hjjJybmTQHK7TROwh9/AQ==", BinaryEncoding.Base64), Compression.Deflate))), {{"Mineral", type text}, {"Exporter", type text}, {"Industry", type text}, {"Corridor", type text}, {"CustomsUSD", Int64.Type}, {"FreightUSD", Int64.Type}, {"Stability", type number}})
+
